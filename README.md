@@ -1,8 +1,8 @@
-LeetCode Solutions
+# LeetCode Solutions
 
 This repository contains my solutions to problems solved on LeetCode as part of my regular practice in data structures, algorithms, and problem-solving.
 
-About
+## About
 
 The repository includes solutions to problems from different categories, including:
 
@@ -16,7 +16,7 @@ The repository includes solutions to problems from different categories, includi
 
 The problems include both regular LeetCode practice questions and daily challenges.
 
-Problems Solved
+## Problems Solved
 
 Some of the problems covered in this repository include:
 
@@ -28,18 +28,18 @@ Some of the problems covered in this repository include:
 The solutions demonstrate the use of concepts such as:
 
 - Arrays and array manipulation
-- Stack operations using "push()" and "pop()"
+- Stack operations using `push()` and `pop()`
 - Sorting and counting techniques
 - Frequency arrays
 - Iteration and conditional logic
 - Basic algorithm optimization
 
-Languages Used
+## Languages Used
 
 - JavaScript
 - Java
 - Python
 
-Progress
+## Progress
 
 This repository will be updated regularly as I solve more problems and learn new data structures and algorithms.
